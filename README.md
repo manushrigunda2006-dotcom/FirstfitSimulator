@@ -38,7 +38,7 @@ This simulator provides a visual and interactive way to understand how memory al
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/your-username/first-fit-simulator.git
+   git clone https://github.com/manushrigunda2006-dotcom/first-fit-simulator.git
    ```
 
 2. Open the project folder.
