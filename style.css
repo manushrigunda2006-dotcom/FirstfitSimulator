@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.input-section {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.reset {
+    background: #64748b;
+}
+
+.reset:hover {
+    background: #475569;
+}
+
+h2 {
+    margin: 25px 0 15px;
+    color: #334155;
+}
+
+.memory-block {
+    background: #dbeafe;
+    border-left: 5px solid #2563eb;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+}
+
+.memory-block strong {
+    color: #1d4ed8;
+}
+
+.memory-bar {
+    display: flex;
+    height: 25px;
+    background: #e2e8f0;
+    margin-top: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.allocated {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    padding-top: 5px;
+}
+
+.free {
+    background: #cbd5e1;
+    text-align: center;
+    font-size: 12px;
+    padding-top: 5px;
+    color: #334155;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.success {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.failure {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+#statistics {
+    background: #eff6ff;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}

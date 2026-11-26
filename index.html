@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Fit Memory Allocation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>First Fit Memory Allocation</h1>
+        <p class="subtitle">Operating Systems Simulation</p>
+
+        <div class="input-section">
+            <label>Memory Blocks (KB)</label>
+            <input type="text" id="blocks" placeholder="100, 500, 200, 300, 600">
+
+            <label>Process Sizes (KB)</label>
+            <input type="text" id="processes" placeholder="212, 417, 112, 426">
+
+            <button onclick="firstFit()">Run First Fit</button>
+            <button onclick="resetSimulation()" class="reset">Reset</button>
+        </div>
+
+        <h2>Memory Allocation</h2>
+        <div id="memory"></div>
+
+        <h2>Allocation Result</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Process</th>
+                    <th>Size</th>
+                    <th>Memory Block</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="result"></tbody>
+        </table>
+
+        <h2>Memory Statistics</h2>
+        <div id="statistics"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
